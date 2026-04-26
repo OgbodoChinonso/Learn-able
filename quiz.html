@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+<link rel="stylesheet" href="quiz.css"> 
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<title>Quizz</title>
+  </head>
+  <body>
+    <header class="main-header">
+        
+        <nav class="main-nav">
+            <h1 class="logo">
+            Good luck on your quiz!
+        </h1>
+            <ul style= 'list-style-type: none'>
+                <li><a href="home.html" class="">Home</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="score.html">Score</a></li>
+                <li><a href="riddles.html">Riddles</a></li>
+                <li><a href="answers.html">Answers</a></li>
+            </ul>
+        </nav>
+        </header>
+
+        <div class="quiz-container"> 
+        <p class="instruction">
+            This are the instructions
+        </p>
+         <p class="question">Loading questions</p>
+            <div class="options"></div>    
+        <button onclick="loadQuestion() "class="next-btn" >Next</button>  
+         <h3 class="progress"></h3>
+        </div>
+        
+
+<!-- <footer class="main-footer">
+    <div class="footer-container">
+        
+        <div class="footer-left">
+            <div class="logo">Foodieland<span class="dot">.</span></div>
+            <p class="tagline">Lorem ipsum dolor sit amet, consectetuipisicing elit.</p>
+        </div>
+
+        <nav class="footer-nav">
+            <ul>
+                <li><a href="#">Recipes</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="#">About us</a></li>
+            </ul>
+        </nav>
+        
+    </div>
+</footer> -->
+<script src="quiz.js"></script> 
+ </body>
